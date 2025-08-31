@@ -1,0 +1,274 @@
+header{
+    display: flex;
+    height: 550px;
+    width: 100%;
+}
+video{
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height:550px;
+    object-fit: cover;  
+}
+
+@font-face{
+    font-family: 'Andina Demo';
+    src: url('Andina\ Demo.otf');
+}
+h1{
+    font-family: 'Andina Demo';
+}
+.section1{
+    list-style-type: none;
+    display: flex;
+    background-color: rgb(0, 167, 144);
+    position: sticky;
+    top: 0%;
+    margin: 0px;
+    overflow: hidden;
+    z-index: 2;
+    padding: 0%;
+}
+.list1{
+    flex: 1;
+    padding: 0px;
+    margin: 0px;
+}
+.list1 a{
+    display: block;
+    color: black;
+    text-decoration: none;
+    padding: 14px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.list1 a:hover{
+    background-color: rgb(0, 1, 32);
+    color: white;
+}
+body{
+    margin: 0%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.head1{
+    text-align: center;
+}
+.p1{
+    margin: 20px;
+    text-align: center;
+    font-size: 18px;
+}
+h2,p,h3{
+    margin: 20px;
+}
+.p2{
+    font-size: 18px;
+}
+p{
+    font-size: 16px;
+}
+li{
+    padding: 10px;
+}
+.containermain{
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+}
+.container1{
+    margin: 10px;
+    width: 60%;
+}
+.image{
+    width: 180px;
+    height: 130px;
+    border-radius: 50%;
+}
+.container2{
+    margin: 20px;
+    width: 40%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content:right;
+    gap: 30px;
+    height: 320px;
+}
+.container3{
+    border-radius: 20px;
+    margin: 10px;
+}
+h4{
+    margin: 10px;
+    text-align: center;
+}
+.containermain2{
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+.image2{
+    border-radius: 30px;
+    z-index: 1;
+}
+.image3{
+    width: 240px;
+    height: 200px;
+}
+.containermain3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px;
+    width: fit-content;
+    flex-wrap: wrap;
+}
+.container4{
+    width: 242px;
+    height: 250px;
+
+}
+footer{
+    background-color: rgb(0, 167, 144);
+    padding: 20px;
+    bottom: 0%;
+}
+.head2{
+    text-align: center;
+}
+.div1{
+    align-items: center;
+    display: flex;
+}
+.image4{
+    width: 230px;
+    height: 170px;
+}
+.container5{
+    align-items: center;
+    margin: 50px;
+    gap: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+.header1{
+    background-color: rgb(0, 167, 144);
+    width: 100%;
+    height: 300px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+.box1{
+    margin: 40px;
+}
+.container6{
+    width: 400px;
+    height: 300px;
+}
+.image5{
+    width: 400px;
+    height: 250px;
+}
+.img01{
+    width: 400px;
+    height: 300px;
+}
+.container7{
+    width: 400px;
+    height: 550px;
+    background-color: rgb(215, 255, 242);
+}
+.containermain4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin: 20px;
+    width: fit-content;
+    flex-wrap: wrap;
+}
+.box2{
+    margin: 60px 150px 60px 150px;
+}
+@media only screen and (max-width: 600px) {
+    header {
+        position: relative; /* Keep the header position normal */
+        height: 40vh; /* Set the height for the video on mobile to 40% of the viewport */
+    }
+    video {
+        width: 100%;
+        height: 40vh; /* Video height is 40% of the viewport height on mobile */
+        object-fit: cover;
+    }
+    .containermain {
+        width: 100%;
+        margin: 0px;
+    }
+
+    .container1 {
+        width: 100%; /* Full width for text content */
+        margin: 10px;
+    }
+    .list1 a{
+        font-size: 14px;
+        text-align: center;
+        text-wrap: wrap;
+    }
+    .section1{
+        align-items: center;
+        margin: 0%;
+        padding: 0%;
+    }
+    .container2 {
+        width: 50%; /* Full width for images */
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center; /* Center the images */
+        gap: 100px;
+        padding-top: 300px;
+    }
+
+    .image {
+        width: 100px; /* Smaller image size for mobile */
+        height: 80px; /* Maintain aspect ratio */
+    }
+    .image4{
+        width: 100px; /* Smaller image size for mobile */
+        height: 70px;
+    }
+    .container5{
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin: 20px;
+    }
+    .containermain3{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .container6{
+        width: 100%;
+    }
+    .image5{
+        width: 100%;
+    }
+    .container7{
+        width: 100%;
+        height: auto;
+    }
+    .img01{
+        width: 100%;
+    }
+    .box2{
+        margin: 10px;
+    }
+}
